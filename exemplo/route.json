@@ -1,0 +1,54 @@
+{
+  "robot": {
+    "speed_kmh": 5.5,
+    "battery_pct": 88,
+    "payload_kg": 9
+  },
+  "segments": [
+    {
+      "name": "Bakery block",
+      "distance_m": 180,
+      "width_m": 2.4,
+      "slope_pct": 2,
+      "crossings": 1,
+      "ramp": true,
+      "pedestrians_per_hour": 140
+    },
+    {
+      "name": "Market front",
+      "distance_m": 260,
+      "width_m": 1.4,
+      "slope_pct": 3,
+      "crossings": 2,
+      "ramp": true,
+      "pedestrians_per_hour": 420
+    },
+    {
+      "name": "Old stairs corner",
+      "distance_m": 120,
+      "width_m": 0.9,
+      "slope_pct": 9,
+      "crossings": 1,
+      "ramp": false,
+      "pedestrians_per_hour": 90
+    },
+    {
+      "name": "Park edge",
+      "distance_m": 340,
+      "width_m": 3.0,
+      "slope_pct": 1,
+      "crossings": 0,
+      "ramp": true,
+      "pedestrians_per_hour": 200
+    },
+    {
+      "name": "Clinic door",
+      "distance_m": 150,
+      "width_m": 1.8,
+      "slope_pct": 4,
+      "crossings": 1,
+      "ramp": true,
+      "pedestrians_per_hour": 260
+    }
+  ]
+}

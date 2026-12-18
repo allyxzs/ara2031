@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" font-family="sans-serif">
+<rect width="760" height="310" rx="24" fill="#0b0f1a"/>
+<text x="28" y="42" font-size="24" font-weight="bold" fill="#f8fafc">ARA 2031 — Sidewalk Delivery Robot Planner</text>
+<text x="28" y="82" font-size="14" fill="#cbd5e1">Old stairs corner</text>
+<rect x="250" y="66" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="66" width="33.6" height="18" rx="9" fill="#a3e635"/>
+<text x="682" y="82" font-size="14" fill="#f8fafc">8.0</text>
+<text x="28" y="126" font-size="14" fill="#cbd5e1">Market front</text>
+<rect x="250" y="110" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="110" width="310.8" height="18" rx="9" fill="#a3e635"/>
+<text x="682" y="126" font-size="14" fill="#f8fafc">74.0</text>
+<text x="28" y="170" font-size="14" fill="#cbd5e1">Bakery block</text>
+<rect x="250" y="154" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="154" width="420.0" height="18" rx="9" fill="#a3e635"/>
+<text x="682" y="170" font-size="14" fill="#f8fafc">100.0</text>
+<text x="28" y="214" font-size="14" fill="#cbd5e1">Park edge</text>
+<rect x="250" y="198" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="198" width="420.0" height="18" rx="9" fill="#a3e635"/>
+<text x="682" y="214" font-size="14" fill="#f8fafc">100.0</text>
+<text x="28" y="258" font-size="14" fill="#cbd5e1">Clinic door</text>
+<rect x="250" y="242" width="420" height="18" rx="9" fill="#1e293b"/>
+<rect x="250" y="242" width="420.0" height="18" rx="9" fill="#a3e635"/>
+<text x="682" y="258" font-size="14" fill="#f8fafc">100.0</text>
+</svg>
